@@ -6,15 +6,13 @@ A claims adjuster's day, task by task.
 
 10 tasks. 9 hours.
 
-By 2030, 64% is agent-executable — the lowest of five occupations mapped so far.
+The claim you hear: claims handling is file work, and file work is software. Adjusters are next.
 
-The top of the chart: entering claim payments and reserves, 90%; examining claims forms for coverage, 80%; verifying settlement data, 75%; assessing property damage, 70%.
+Here is the map. By 2030, 64% of the day is agent-executable — the lowest of the occupations mapped so far. Entering claim payments and reserves, 90%. Examining claim forms for coverage, 80%. Verifying settlement data, 75%. Assessing property damage, 70%.
 
-The file work automates. The file is the check. Payments, forms and estimates reconcile against records an agent can read.
+Now the other side. Someone sits on the other side of every claim. Negotiating a settlement scores 45%. Flagging questionable claims for fraud review, 50%. Judgment calls — coverage disputes, denial, escalation — 25%. The human core is 36% of the day, and adversarial.
 
-What does not automate: negotiating a settlement, 45%; flagging a questionable claim for fraud review, 50%; and the judgment calls — coverage disputes, denial, escalation — at 25%.
-
-The human core is 36% of the day, and it is adversarial. There is someone on the other side of every claim.
+So what survives both sides? The file work automates because the file is the check — payments, forms and estimates reconcile against records an agent can read. The negotiation does not automate, and it is learned by working the files.
 
 If agents take the file work, who learns to negotiate the settlement?
 

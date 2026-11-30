@@ -6,15 +6,13 @@ A junior lawyer's day, task by task.
 
 10 tasks. 10 hours.
 
-By 2030, 72% is agent-executable.
+The claim you hear: law is documents, and documents are what AI does best. Junior lawyering is finished.
 
-The top of the chart: cite-checking, 90%; billing and time entry, 90%; document review, 85%; legal research and memo drafting, 80%; due-diligence summaries, 80%.
+The map: by 2030, 72% of the junior day is agent-executable. Cite-checking, 90%. Billing and time entry, 90%. Document review, 85%. Legal research and memo drafting, 80%. Due-diligence summaries, 80%.
 
-Those are not random tasks. They are the apprenticeship.
+Now the other side. Courts have sanctioned lawyers for fake AI citations. Privilege calls can expose a client. And Goldman Sachs put legal at 44% automatable — for all lawyers. Both numbers can be true: partners do judgment, juniors do documents. Thomson Reuters counts 26% of legal organizations actively using generative AI, up from 14% a year earlier.
 
-The market knows: document review, research and summarization are the three most-used AI applications in law firms. Thomson Reuters counts 26% of legal organizations actively using generative AI, up from 14% a year earlier. Goldman Sachs put legal at 44% automatable — for all lawyers. Juniors sit higher, because juniors get the documents.
-
-The human core that remains — strategy, settlement posture, client counsel — is 28% of the day.
+So what survives both sides? Document work automates because it checks itself against sources. The judgment — strategy, settlement posture, client counsel, 28% of the day — does not. Judgment is learned by doing documents.
 
 If the document work becomes agent work, where do senior lawyers learn judgment?
 

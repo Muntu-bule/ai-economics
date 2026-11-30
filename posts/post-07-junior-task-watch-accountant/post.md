@@ -6,15 +6,13 @@ Junior accountant's day, task by task.
 
 10 tasks. 9 hours.
 
-By 2030, 72% is agent-executable.
+The claim you hear: accounting is rules, and rules are software. Junior accounting is finished.
 
-The top of the chart: tying out the trial balance, 90%; journal entries and the close checklist, 85%; bank and intercompany reconciliations, 85%; vouching invoices for audit evidence, 80%.
+Here is the map. By 2030, 72% of the junior day is agent-executable. Tying out the trial balance, 90%. Journal entries and the close, 85%. Bank reconciliations, 85%. Vouching invoices, 80%.
 
-Those are not random tasks. They are the apprenticeship.
+Now the other side. Accountants have heard this claim for forty years — spreadsheets, then ERP systems — and the profession kept growing, because automation raised the value of judgment. The bottom of this chart is that judgment: materiality, risk, what to escalate to the senior. It scores 25–30%, and it is 28% of the day.
 
-Why it scores at the top: the output checks itself. A tie-out reconciles or it does not. A reconciliation matches or it throws an exception. Where the work verifies itself, agents deploy first.
-
-The human core that remains — materiality, risk, what to escalate to the senior — is 28% of the task content. It carries most of the training value.
+So what survives both sides? The file work automates because it checks itself — a tie-out reconciles or it does not. The judgment does not automate, and it is learned by doing the file work.
 
 If nearly three-quarters of the junior day becomes agent work, where do senior accountants come from in 2035?
 

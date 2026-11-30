@@ -6,17 +6,13 @@ A junior doctor's day. A nurse's shift.
 
 20 tasks. Two maps.
 
-By 2030, 60% of the junior doctor's day is agent-executable. For the nurse: 55%.
+The claim you hear: AI is taking over medicine. 81% of US physicians now use AI, from 38% in 2023. Nurse AI use nearly tripled in a year, to 44%. Documentation leads for both.
 
-The top of both charts is paperwork. Doctor: clinical documentation, 85%; discharge instructions and care plans, 80%. Nurse: charting, 85%; care coordination, 75%; admissions and discharges, 70%.
+Here are the maps. By 2030, 60% of the junior doctor's day is agent-executable. For the nurse: 55%. The top of both charts is paperwork — clinical documentation, 85%; discharge instructions, 80%; charting, 85%; care coordination, 75%.
 
-The adoption data agrees. 81% of US physicians now use AI, from 38% in 2023; documentation is the leading use. Nurse AI use nearly tripled in a year, to 44%, led by charting.
+Now the other side. The bottom of both charts is the bedside. Procedures, 20%. Physical care, 10%. Medication administration, 35% — the act is physical. Diagnosis and deterioration calls, 25–30% — judgment with a signature attached. And the observed data agrees: measured AI use at the bedside is close to zero. Software drafts; clinicians sign.
 
-Residents learn by writing the note and taking the history. Nurses learn the ward by charting it.
-
-The bottom of both charts is the bedside. Procedures, 20%. Physical care, 10%. Medication administration, 35% — the act is physical. Diagnosis and deterioration calls, 25–30% — judgment with a signature attached.
-
-The human core is 40% of the doctor's day and 45% of the nurse's. It is what patients can see.
+So what survives both sides? The paperwork automates because it reconciles against records. The hands do not. The human core — 40% of the doctor's day, 45% of the nurse's — is what patients can see. And residents learn by writing the note; nurses learn the ward by charting it.
 
 If agents take the paperwork, who trains the hands that remain?
 

@@ -4,13 +4,13 @@
 
 Every Big 5 bank has a copilot.
 
-100% of Canada's Big 5 banks have deployed AI copilots firm-wide. Across the top 50 banks, 1,107 AI use cases disclosed since 2021. Only 12% disclose an operational-KPI effect; barely 1% a financial result.
+The claim: AI deployment is proof of value. 100% of Canada's Big 5 banks have deployed AI copilots firm-wide. Across the top 50 banks, 1,107 AI use cases disclosed since 2021. More announcements every single quarter. The story writes itself — banks are winning with AI.
 
-A deployment count is a count of announcements. It is not a wage.
+Now the other side. A deployment count is just a count of announcements. It is not a wage. Statistics Canada, average weekly earnings: finance and insurance grew 19.1% from 2021 to 2025. Professional services grew 22.0%. The weekly gap widened from −$56 to −$110; into 2026 it is −$123. And only 12% of those 1,107 use cases disclose any measurable result.
 
-Statistics Canada, average weekly earnings: finance and insurance grew 19.1% from 2021 to 2025. Professional services grew 22.0%. The weekly gap widened from −$56 to −$110; into 2026 it is −$123.
+Honest limit: that does not prove AI held finance pay down. Composition, bonuses and the rate cycle move these averages, and the gap did not widen smoothly — the endpoints are what the data supports.
 
-That does not prove AI held finance pay down. Composition, bonuses and the rate cycle move these averages. It proves the counts are silent on wages.
+So what survives both sides? Deployment counts say nothing about wages — in either direction. Judge banks on disclosed value and on actual pay data, not on announcements.
 
 When a bank announces its 1,000th AI use case, what should we ask next: how many copilots, or whose paycheque changed?
 
