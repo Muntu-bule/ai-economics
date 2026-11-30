@@ -2,15 +2,15 @@
 
 ## Post copy
 
-1,107 use cases, 12 with a number.
+1,107 AI projects. 12 with proof.
 
-Only 12% disclose an effect on an operational KPI. Barely 1% disclose a financial return. Only 12 of the 50 report any realised or projected AI value, up from 8.
+The claim everywhere: banks are winning with AI. The top 50 banks have announced 1,107 AI projects since 2021. Consultants promise hundreds of billions in value. Scores are rising — the average bank is up 26% in a year, and the gap from first to tenth narrowed by a quarter.
 
-RBC targets $700 million in net AI value by next year, toward C$700M–$1B by fiscal 2027. TD reported C$195 million in nine months, against a C$200 million target. That is 97.5% of the way there.
+Now the other side. Only 12% of those projects report any measurable result. Barely 1% report a financial result. Only 12 of the 50 banks report any AI value at all, up from 8 last year. Silence is not proof of failure — a bank may gain value it does not disclose. MIT found the same pattern everywhere: only 5% of AI pilots show a measurable effect on profit and loss.
 
-They are value reported, not returns earned. Nobody has published the spend underneath, so no return can be computed.
+So what survives both sides? This: adoption is real, proof is scarce. And proof is possible — TD reported C$195 million of AI value in nine months, 97.5% of its full-year target. RBC targets C$700 million to $1 billion by 2027. When the value exists, banks can say so.
 
-MIT found 5% of AI pilots show measurable P&L impact. The average bank score rose 26%, and the gap between #1 and #10 narrowed by a quarter.
+Judge banks on disclosed value, not announced projects.
 
 Tomorrow: where the money is going, bank by bank.
 

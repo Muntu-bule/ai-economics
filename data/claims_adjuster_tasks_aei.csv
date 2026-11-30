@@ -1,0 +1,11 @@
+task,hours_per_day,agent_autonomy_2030,verdict
+Examine claims forms & policy records to determine coverage,1.5,0.80,Agent-led
+Investigate & assess damage to property; create or review damage estimates,1.5,0.70,Agent-led
+Interview or correspond with claimants witnesses police physicians,1.0,0.55,Augmented
+Verify & analyse data used in settling claims - validity per company practice,1.0,0.75,Agent-led
+Analyse information gathered by investigation; report findings & recommendations,0.75,0.65,Augmented
+Enter claim payments reserves & new claims; file documentation,0.75,0.90,Agent-led
+Negotiate claim settlements or recommend litigation when settlement fails,0.75,0.45,Augmented
+Adjust reserves / provide reserve recommendations,0.5,0.60,Augmented
+Flag questionable claims; refer to investigator / SIU fraud checks,0.5,0.50,Augmented
+Judgment: coverage disputes denial what to escalate to the senior / counsel,0.75,0.25,Human-core

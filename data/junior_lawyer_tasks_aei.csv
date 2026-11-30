@@ -1,0 +1,11 @@
+task,hours_per_day,agent_autonomy_2030,verdict
+Document review & e-discovery first-pass,2.0,0.85,Agent-led
+Legal research & memo drafting,1.5,0.8,Agent-led
+"Draft contracts, pleadings & correspondence",1.5,0.75,Agent-led
+Due diligence: document summaries & issue spotting,1.0,0.8,Agent-led
+Cite-checking & formatting,0.75,0.9,Agent-led
+"Client intake, fact gathering & file organization",0.75,0.65,Augmented
+Deposition & hearing preparation,0.75,0.55,Augmented
+"Billing, time entry & matter admin",0.5,0.9,Agent-led
+Client meetings & counsel,0.5,0.3,Human-core
+"Judgment: strategy, settlement posture, what to escalate to the partner",0.75,0.25,Human-core

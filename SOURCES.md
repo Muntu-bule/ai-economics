@@ -9,7 +9,7 @@ Accessed October 2026 unless noted. Rule: no source line, no number in a post.
   - https://www.investmentexecutive.com/industry-news/rbc-td-rank-among-top-10-banks-for-ai-maturity/
 - TD AI value: C$195M reported in first 9 months of FY2026 toward a C$500M combined revenue-and-savings target — bank disclosures / Evident coverage (above).
 - McKinsey Global Institute (2023), "The Economic Potential of Generative AI" — generative AI could add USD 200–340B in annual value to global banking (9–15% of operating profits).
-- MIT Project NANDA (2025) — ~95% of enterprise generative-AI pilots showed no measurable P&L impact.
+- MIT NANDA, The GenAI Divide: State of AI in Business 2025 — ~95% of enterprise generative-AI pilots showed no measurable P&L impact.
 
 ## Bank deployments (Posts 01, 02, 04, 05)
 - RBC: 72,000+ employees using AI tools; Aiden QuickTakes; AI value target C$700M–$1B by 2027 — RBC disclosures and investor materials, 2025–26.
@@ -22,7 +22,7 @@ Accessed October 2026 unless noted. Rule: no source line, no number in a post.
 
 ## Task exposure & labour research (Posts 02, 04, 05)
 - O*NET occupational task taxonomies (financial analysts; customer service representatives; software developers) — U.S. Department of Labor, onetonline.org.
-- Anthropic Economic Index datasets (observed exposure by occupation) — https://huggingface.co/datasets/Anthropic/EconomicIndex — license: MIT (verified 2026-10-20).
+- Anthropic Economic Index datasets (observed exposure by occupation) — https://huggingface.co/datasets/Anthropic/EconomicIndex — data CC-BY, code MIT (verified 2026-11-25).
 - Massenkoff & McCrory (2026), "Labor market impacts of AI: A new measure and early evidence" — Anthropic Institute.
 - Wilmers et al. (Oct 2026), "How employment is changing at Anthropic" — Anthropic Institute (junior share of technical hires 27% → 9%; agent hours vs human hours).
 - Felten, Raj & Seamans AI Occupational Exposure (AIOE) scores — https://raw.githubusercontent.com/openai/GPTs-are-GPTs/main/data/autoScores.csv (column: felten_raj_seamans; verified live 2026-10-20).
@@ -34,7 +34,7 @@ Accessed Nov 2026. The firms do not publish the same kind of number — McKinsey
   - https://www.accenture.com/en/insights/banking/accenture-banking-trends-2026
 - Deloitte, "Changing the game: The impact of artificial intelligence on the banking and capital markets sector" (Deloitte Global Financial Services, June 2024) — potential operating margin increase of 5–7% in 2–3 years, 10–15% in 5–7 years, on a typical cost-to-income profile. Basis: operating margin, not dollars.
   - https://www.deloitte.com/us/en/alliances/articles/oracle-alliance-changing-the-game.html
-- EY-Parthenon, 2025 Generative AI in Banking survey (100 senior decision-makers) — 47% of banks have fully implemented generative AI applications in 2025, up from 10% in 2023. Via secondary reporting — confirm against EY's own page before any wider claim.
+- EY-Parthenon, 2025 Generative AI in Banking survey (100 US banking employees, March 2025) — 47% of respondents had rolled out GenAI applications in 2025, up from 10% in 2023 (EY's wording: "rolled out GenAI applications"; confirmed on EY's own page 2026-11-22).
 - KPMG, Q3 2026 pulse, banking cut (n=100, $1B+ US banks) — 65% report measurable value. Not quoted: the 65% could not be verified against a primary source (the Q3 2026 KPMG deck found says 58% of large US firms, cross-industry, n=314; no Q3 2026 Banking deck found). Post #3 omits KPMG rather than printing the figure unverified; the method note says so.
 
 ## North America top 10 (Post 06)
@@ -45,3 +45,13 @@ Accessed Nov 2026. The firms do not publish the same kind of number — McKinsey
 
 ## Wages & employment (paper, in progress)
 - Statistics Canada, Table 14-10-0203-01 — average weekly earnings by industry (NAICS 52, finance & insurance), monthly: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1410020301
+
+## Legal & medical adoption (Posts 11–12, checked 2026-11-30)
+- Thomson Reuters Institute, *Generative AI in Professional Services* (2025; 1,702 respondents, Jan–Feb 2025): 26% of legal organizations actively using GenAI (14% in 2024); top use cases among users — document review 77%, legal research 74%, document summarization 74%.
+- Clio, *Legal Trends Report* (2025): 79% of legal professionals use AI (any); 40% use legal-specific AI.
+- American Bar Association, *Legal Technology Survey Report* (2024): 30% of respondents using AI-based tools (11% in 2023).
+- Wolters Kluwer, *Future Ready Lawyer Survey* (2026; 810 lawyers, fieldwork Aug 2025): 92% use at least one AI tool daily (broad "any tool" question).
+- Goldman Sachs Global Economics (Briggs & Kodnani, Mar 2023): legal professions 44% of workload automatable (US, all lawyers).
+- American Medical Association, Physician Survey on Augmented Intelligence (2026; n≈1,700): 81% of US physicians use AI in practice, up from 38% in 2023. 2024 survey (n≈1,200): 66%; top uses — documentation of billing codes/charts/visit notes 21%, discharge instructions/care plans/progress notes 20%.
+- Incredible Health, *Annual State of Nursing* (2026; 2,240 US nurses): 44% use AI, up from 15% in 2025; top uses — documentation/charting 37%, patient education 37%, drug/clinical reference lookups 32%.
+- Task taxonomies (Posts 07, 11–13): O*NET core tasks — Accountants and Auditors (SOC 13-2011); Insurance Claims Adjusters (SOC 13-1031, NOC 12201); Lawyers (SOC 23-1011, NOC 41101); Physicians (SOC 29-1215/1216, NOC 31102/31101); Registered Nurses (SOC 29-1141, NOC 31301).

@@ -1,0 +1,11 @@
+task,hours_per_day,agent_autonomy_2030,verdict
+Charting & EHR documentation,2.0,0.85,Agent-led
+Medication administration,1.5,0.35,Human-core
+"Vitals, monitoring & early-warning review",1.0,0.65,Augmented
+Patient assessment & care planning,1.0,0.5,Augmented
+"Care coordination: orders, referrals, scheduling",0.75,0.75,Agent-led
+Patient & family education,0.75,0.55,Augmented
+"Admissions, transfers & discharges",0.75,0.7,Agent-led
+Handoffs & team communication,0.5,0.6,Augmented
+"Direct physical care: turning, mobility, hygiene",1.0,0.1,Human-core
+"Judgment: deterioration calls, escalation, advocacy",0.75,0.25,Human-core

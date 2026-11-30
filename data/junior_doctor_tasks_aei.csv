@@ -1,0 +1,11 @@
+task,hours_per_day,agent_autonomy_2030,verdict
+"Clinical documentation: notes, charts & billing codes",2.0,0.85,Agent-led
+"Discharge instructions, care plans & progress notes",1.0,0.8,Agent-led
+"Orders, referrals & prior authorizations",1.0,0.75,Agent-led
+"Review labs, imaging & results; follow-up",1.0,0.7,Agent-led
+Patient interviews & history-taking,1.0,0.5,Augmented
+Bedside procedures & examinations,1.0,0.2,Human-core
+Handoffs & team coordination,0.75,0.6,Augmented
+Research: guidelines & literature summaries,0.5,0.85,Agent-led
+Family communication & goals-of-care talks,0.5,0.25,Human-core
+"Judgment: diagnosis, treatment plan, escalation",1.25,0.3,Human-core

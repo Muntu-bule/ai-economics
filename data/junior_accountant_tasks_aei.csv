@@ -1,0 +1,11 @@
+task,hours_per_day,agent_autonomy_2030,verdict
+Tie out trial balance & reconcile general-ledger accounts,1.5,0.90,Agent-led
+Vouch invoices & sample-test transactions for audit evidence,1.5,0.80,Agent-led
+Prepare journal entries & month-end close checklist,1.0,0.85,Agent-led
+Draft financial-statement schedules & disclosure notes,1.0,0.75,Agent-led
+Reconcile bank & intercompany accounts,0.75,0.85,Agent-led
+Prepare tax provision & compliance workpapers,0.75,0.70,Agent-led
+Analytical review: flag unusual fluctuations and draft explanations,0.75,0.60,Augmented
+Client PBC requests and follow-ups & status coordination,0.75,0.55,Augmented
+Walkthroughs & meetings with client staff,0.5,0.30,Human-core
+Judgment: materiality and risk assessment and what to escalate to the senior,0.5,0.25,Human-core
