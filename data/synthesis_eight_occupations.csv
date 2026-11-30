@@ -1,0 +1,9 @@
+occupation,post,tasks,hours_per_day,agent_executable_pct,human_core_pct,human_core_label,status,source_csv
+Junior Analyst,Post #2,10,10.0,64.75,35.25,Judgment and relationships,scored,data/junior_tasks_aei.csv
+Contact Centre,Post #4,9,7.5,69.83,30.17,Empathy under pressure,scored,data/contact_centre_tasks_aei.csv
+Junior Developer,Post #5,10,8.0,71.88,28.12,Design and translation,scored,data/junior_dev_tasks_aei.csv
+Junior Accountant,Post #7,10,9.0,71.67,28.33,Materiality and escalation,draft,data/junior_accountant_tasks_aei.csv
+Junior Lawyer,Post #11,10,10.0,71.88,28.12,Strategy and client counsel,draft,data/junior_lawyer_tasks_aei.csv
+Claims Adjuster,Post #13,10,9.0,64.31,35.69,Negotiation and judgment,draft,data/claims_adjuster_tasks_aei.csv
+Junior Doctor,Post #12,10,10.0,60.25,39.75,Bedside and diagnosis,draft,data/junior_doctor_tasks_aei.csv
+Registered Nurse,Post #12,10,10.0,54.62,45.38,Hands-on care and deterioration calls,draft,data/nurse_tasks_aei.csv

@@ -30,7 +30,7 @@ and is not in this repo.
 | 12 | Junior Task Watch — Doctor + Nurse | Doctor ~60%, Nurse ~55% agent-executable by 2030 (draft scores; method extended beyond banking) |
 | 13 | Junior Task Watch — Claims Adjuster | ~64% agent-executable by 2030 (draft scores) |
 | 14 | 2027 Conversations #1: The Junior Pipeline Problem | 65% / 70% / 72% — one pattern across three junior occupations |
-| Synthesis | Three Occupations, One Pattern | The AEI public launch — not one of the fourteen; follows the daily run |
+| Synthesis | Eight Occupations, One Pattern | The AEI public launch — eight junior occupations, 55%–72% agent-executable; not one of the fourteen; follows the daily run |
 
 Scope: banking, starting with Canada's Big 5 and expanding to North
 America's top 10. Posts 11 and 12 apply the same task-level method
