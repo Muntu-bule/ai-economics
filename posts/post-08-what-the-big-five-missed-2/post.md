@@ -15,7 +15,7 @@ So what survives both sides? Deployment counts say nothing about wages — in ei
 When a bank announces its 1,000th AI use case, what should we ask next: how many copilots, or whose paycheque changed?
 
 —
-Method note: The Big Five here are the consultancies: McKinsey, Deloitte, EY, KPMG, Accenture — not the banks. Sources — Evident AI Index 2026 (use-case and disclosure figures); Statistics Canada average weekly earnings by industry, Table 14-10-0203-01 (NAICS 52 vs 54), annual means from the monthly series Jan 2021–Jul 2026 (2026 is Jan–Jul only). Descriptive, not causal; nominal dollars; industry level. Independent research, not investment advice.
+Method note: Big 5 in this post means Canada's five largest banks. The series title, "What the Big Five Missed," names the five consultancies: McKinsey, Deloitte, EY, KPMG, Accenture. Sources — Evident AI Index 2026 (use-case and disclosure figures); Statistics Canada average weekly earnings by industry, Table 14-10-0203-01 (NAICS 52 vs 54), annual means from the monthly series Jan 2021–Jul 2026 (2026 is Jan–Jul only). Descriptive, not causal; nominal dollars; industry level. Independent research, not investment advice.
 
 ## First comment
 
