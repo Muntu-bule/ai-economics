@@ -64,7 +64,7 @@ python3 code/make_chart.py        # Post 01 — and make_chart2.py … make_char
 python3 run_all.py
 ```
 
-Expected: notebooks 01 and 03 run, `ALL CHECKS PASSED` — n=134,
+Expected: notebooks 01, 02 and 03 run, `ALL CHECKS PASSED` — n=134,
 R²=0.6735, b3 −0.0237, SE 0.0162, p=0.146, 67 wage rows. The DiD is:
 log(wage) on Finance + Post2023 + Finance×Post2023 + month-of-year FE,
 HC1 SEs, StatCan Table 14-10-0203-01, NAICS 52 vs NAICS 54. Reading:
@@ -72,7 +72,8 @@ no detectable finance wage premium after 2023 (finance smoothed
 +13.9% vs control +13.4%, Jul 2023→Jul 2026).
 
 Files: `run_all.py` (repo root), `notebooks/01_wage_analysis.py`,
-`notebooks/03_industry_did_provisional.py`,
+`notebooks/02_soc_noc_crosswalk.py` (vendored crosswalk inputs in
+`data/crosswalk/`), `notebooks/03_industry_did_provisional.py`,
 `data/statcan/wage_series.csv` (67 months, Jan 2021–Jul 2026),
 `data/exposure/all_occupations_exposure_merged.csv` (655 occupations),
 `data/crosswalk/soc2018_noc2021_crosswalk.csv` + `coverage_report.md`,
@@ -81,11 +82,10 @@ Files: `run_all.py` (repo root), `notebooks/01_wage_analysis.py`,
 
 ## Honest limits (read before citing)
 
-- Notebook 02 (`02_soc_noc_crosswalk.py`) is **not** re-runnable from
-  a clean clone today: it needs a /tmp concordance input and
-  html5lib, with a hard-coded home path. Its outputs
-  (`data/crosswalk/`, coverage report) are verified for presence
-  only. Do not promise a clean-clone re-run of 02.
+- Notebook 02 (`02_soc_noc_crosswalk.py`) is clean-clone runnable
+  since 2026-12-12: its crosswalk inputs are vendored in
+  `data/crosswalk/` and it regenerates the crosswalk and coverage
+  report byte-identically (verified from a fresh clone 2026-12-13).
 - Chart PNGs are verified for presence; regenerate with the
   `code/make_chart*.py` scripts.
 - Figures are *reported AI value*, not returns — no spend
