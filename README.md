@@ -31,6 +31,7 @@ and is not in this repo.
 | 13 | Junior Task Watch — Claims Adjuster | ~64% agent-executable by 2030 (draft scores) |
 | 14 | 2027 Conversations #1: The Junior Pipeline Problem | 65% / 70% / 72% — one pattern across three junior occupations |
 | Synthesis | Eight Occupations, One Pattern | The AEI public launch — eight junior occupations, 55%–72% agent-executable; not one of the fourteen; follows the daily run |
+| 15 | What the Big Five Missed #3: The Security Bill | Four firms state AI value gross, none nets out security cost; Information Security Analysts observed exposure 0.49 |
 
 Scope: banking, starting with Canada's Big 5 and expanding to North
 America's top 10. Posts 11 and 12 apply the same task-level method
@@ -54,7 +55,7 @@ a blind validation pass; their method notes and chart footers say so.
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
-python3 code/make_chart.py        # Post 01 — and make_chart2.py … make_chart14.py, make_chart_synthesis.py for the rest
+python3 code/make_chart.py        # Post 01 — and make_chart2.py … make_chart15.py, make_chart_synthesis.py for the rest
 ```
 
 ## Reproduce the wage diff-in-diff

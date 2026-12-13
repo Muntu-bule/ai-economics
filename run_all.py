@@ -9,15 +9,12 @@ anything to a public repo.
 
 What runs:
   notebooks/01_wage_analysis.py            — loads the 67-row wage series
+  notebooks/02_soc_noc_crosswalk.py        — SOC 2018 -> NOC 2021 crosswalk
+                                             (vendored inputs, clean-clone
+                                             runnable since 2026-12-12;
+                                             regenerates byte-identical
+                                             crosswalk + coverage report)
   notebooks/03_industry_did_provisional.py — industry DiD, spec 3
-
-What does NOT run (by design, reported honestly in the log):
-  notebooks/02_soc_noc_crosswalk.py — needs /tmp/noc_concordance.html and
-  html5lib, and hard-codes ~/workspace/rbc-ai-wages, so it cannot re-run
-  from a clean clone. Its outputs already exist and are verified for
-  presence instead: data/crosswalk/soc2018_noc2021_crosswalk.csv and
-  data/crosswalk/coverage_report.md. Do not promise a clean-clone
-  re-run of 02 in any README until that is fixed.
 
 Golden numbers (fellowship Table 1, re-run 2026-11-28, identical to the
 2026-11-10 run): n=134, R2=0.6735, b3 (Finance x Post2023) = -0.0237,
@@ -41,6 +38,8 @@ GOLDEN = [
     ("fxp        -0.0237", "b3 point estimate"),
     ("p 0.146", "b3 p-value (not significant at 5%)"),
     ("Loaded 67 rows", "wage series row count (notebook 01)"),
+    ("SOC codes with >=1 NOC 2021 mapping: 655 (100.0%)", "crosswalk coverage (notebook 02)"),
+    ("Total chained rows (SOC -> NOC 2021): 1,595", "crosswalk rows (notebook 02)"),
 ]
 
 REQUIRED_FILES = [
@@ -49,7 +48,11 @@ REQUIRED_FILES = [
     "data/crosswalk/soc2018_noc2021_crosswalk.csv",
     "data/crosswalk/coverage_report.md",
     "notebooks/01_wage_analysis.py",
+    "notebooks/02_soc_noc_crosswalk.py",
     "notebooks/03_industry_did_provisional.py",
+    "data/crosswalk/soc2018_to_noc2016v13.csv",
+    "data/crosswalk/noc2016_to_noc2021_concordance.csv",
+    "data/exposure/finance_exposure_merged.csv",
     "fellowship-figure1-smoothed-trends.png",
     "fellowship-table1-figure1-2026-11-28.md",
 ]
@@ -78,6 +81,7 @@ def main() -> int:
 
     combined = ""
     for rel in ["notebooks/01_wage_analysis.py",
+                "notebooks/02_soc_noc_crosswalk.py",
                 "notebooks/03_industry_did_provisional.py"]:
         code, out = run_notebook(rel)
         combined += out + "\n"
@@ -98,10 +102,10 @@ def main() -> int:
     lines.append("")
 
     lines.append("## Not re-run (honest limits)")
-    lines.append("- notebooks/02_soc_noc_crosswalk.py: needs "
-                 "/tmp/noc_concordance.html + html5lib and a hard-coded "
-                 "home path; outputs verified for presence above, not "
-                 "regenerated. A clean clone cannot re-run 02 today.")
+    lines.append("- notebooks/02_soc_noc_crosswalk.py now re-runs from a "
+                 "clean clone on vendored inputs (fixed 2026-12-12); its "
+                 "step-2 input is the extract of the 2026-10-23 ESDC parse "
+                 "that chains from step 1, not a fresh ESDC download.")
     lines.append("- Chart PNGs are verified for presence only; "
                  "regenerate with the make_chart*.py scripts.")
     lines.append("")
