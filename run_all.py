@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-run_all.py — Rosa MVP v0.1 verification runner (built Sun 29 Nov 2026).
+run_all.py — AEI v0.1 verification runner (built Sun 29 Nov 2026).
 
 Runs the reproducible notebooks in this folder, checks their outputs
 against the golden numbers already verified for the fellowship writing
