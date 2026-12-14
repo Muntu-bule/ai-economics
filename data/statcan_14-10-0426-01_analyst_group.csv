@@ -1,0 +1,11 @@
+year,noc_code,noc_title,geography,type_of_work,gender,age_group,months,avg_hourly_wage_cad,avg_weekly_wage_cad,median_hourly_wage_cad_monthly_avg,median_weekly_wage_cad_monthly_avg,employees_thousands_avg
+2021,111,Professional occupations in finance,Canada (excluding territories),Both full- and part-time employees,Total - Gender,15 years and over,12,41.83,1600.81,37.83,1433.31,385.97
+2022,111,Professional occupations in finance,Canada (excluding territories),Both full- and part-time employees,Total - Gender,15 years and over,12,42.52,1628.63,38.49,1455.24,411.28
+2023,111,Professional occupations in finance,Canada (excluding territories),Both full- and part-time employees,Total - Gender,15 years and over,12,44.55,1688.77,39.45,1488.78,436.65
+2024,111,Professional occupations in finance,Canada (excluding territories),Both full- and part-time employees,Total - Gender,15 years and over,12,45.95,1748.0,40.75,1535.4,438.92
+2025,111,Professional occupations in finance,Canada (excluding territories),Both full- and part-time employees,Total - Gender,15 years and over,12,48.03,1829.17,43.02,1630.37,456.84
+2021,111,Professional occupations in finance,Canada (excluding territories),Full-time employees,Total - Gender,15 years and over,12,41.96,1637.67,38.0,1442.51,372.45
+2022,111,Professional occupations in finance,Canada (excluding territories),Full-time employees,Total - Gender,15 years and over,12,42.45,1660.48,38.64,1475.78,397.01
+2023,111,Professional occupations in finance,Canada (excluding territories),Full-time employees,Total - Gender,15 years and over,12,44.46,1723.0,39.48,1509.6,418.24
+2024,111,Professional occupations in finance,Canada (excluding territories),Full-time employees,Total - Gender,15 years and over,12,45.98,1786.43,40.84,1554.38,422.22
+2025,111,Professional occupations in finance,Canada (excluding territories),Full-time employees,Total - Gender,15 years and over,12,48.05,1857.92,43.21,1645.21,445.13
