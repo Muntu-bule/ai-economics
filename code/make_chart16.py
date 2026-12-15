@@ -28,7 +28,7 @@ for bar, v in zip(bars, growth):
                  color="#8a5a00" if v == max(growth) else "#0b3d91")
 ax1.set_ylim(0, max(growth) * 1.22)
 ax1.set_ylabel("Wage growth 2021–2025 (%, nominal USD)", fontsize=10)
-ax1.set_title("Entry-level pay rose fastest; the top flattened\n"
+ax1.set_title("The 25th percentile jumped first, then matched the median\n"
               "US Financial and Investment Analysts, wage growth by percentile",
               fontsize=13.5, fontweight="bold", loc="left", pad=12)
 ax1.spines[["top", "right"]].set_visible(False)
