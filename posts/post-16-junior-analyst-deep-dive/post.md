@@ -1,7 +1,5 @@
 # Post #16 — The Junior Analyst, Read Against the Indicators
 
-## Article copy
-
 The junior analyst is where this series started. Ten tasks, one working day: about 65% of it is agent-executable by 2030, and 35% stays human-core — judgment and relationships. The most automatable rungs are the apprenticeship rungs: summarizing overnight earnings at 90%, pulling and cleaning data at 85%, compliance checks at 80%, updating comps and valuation models at 75%.
 
 The claim: if AI is compressing that day, the labour indicators should already show it — fewer junior analysts, slower entry-level pay. Anthropic's own junior share of technical hires fell from 27% to 9%. The story writes itself: the bottom rung is being sawn off.
