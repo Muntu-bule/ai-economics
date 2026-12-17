@@ -35,6 +35,7 @@ and is not in this repo.
 | 16 | The Junior Analyst, Read Against the Indicators | Task map says ~65% agent-executable; US analyst headcount +24% and median pay +12.2% (2021–2025) — deployment is not displacement yet |
 | 17 | Verification & Trust | 65% / 70% / 72% agent-executable; the human core is where checking is expensive — OSFI E-23 makes checking a supervised obligation from 1 May 2027 |
 | 18 | Experience Is the Prompt | Juniors gain most output (+21–40%) and keep less skill (50% vs 67% quiz) — experience is a stock, junior work is the flow |
+| Scoreboard #7 | Canada vs US: Two-Speed Adoption | Headline gap 19.2% vs 24.6% partly measurement; finance at parity (40.4% vs 37.5%), professional services the real gap |
 
 Scope: banking, starting with Canada's Big 5 and expanding to North
 America's top 10. Posts 11 and 12 apply the same task-level method
