@@ -1,0 +1,15 @@
+Experience is the prompt.
+
+Watch two people give the same agent the same DevOps job. The senior engineer names the SDLC steps in order: the business rule, the data that must never leave the building, the security review that has to happen before deployment, the cloud storage that must not quietly balloon. The junior, who has never shipped through that pipeline, describes the feature. Both get working output. Only one output survives contact with the enterprise. My hypothesis: AI output is only as good as the knowledge instructing it, and that knowledge is experience — the terminology, the steps, the checklist nobody writes down because everyone who climbed the ladder already carries it.
+
+Vibe coding works in the wild because the wild forgives. A solopreneur app has no security department, no confidentiality duty, no regulator asking where the business rule sits in the process. Enterprise software is the opposite: a missing step is invisible until it is expensive. An agent does what it is told. If nobody told it about the security review, the retention rule or the storage cost, those things do not get done worse. They do not get done.
+
+Now the other side, and it is strong. The largest field experiments we have — 4,867 developers at Microsoft, Accenture and a Fortune 100 firm — found Copilot users completed about 26% more tasks, and the gains were largest for junior and short-tenure developers, roughly 21–40% against 7–16% for seniors. On bounded tasks with checkable output, AI compresses the experience gap. That is real, and any honest account starts there.
+
+But notice what those experiments measured: completed tasks, mainly pull requests. The authors had no access to the code, so quality went unmeasured. And a second trial points at the deeper cost. Anthropic randomized 52 mostly junior engineers learning a new Python library, with or without AI help. Both groups finished at about the same speed. On a quiz minutes later, the AI group scored 50% against 67% for those who coded by hand — nearly two letter grades — with the widest gap on debugging, the exact skill needed to tell whether AI output is wrong. The hand-coders hit more errors and learned from fixing them. The AI group had a smoother hour and kept less of it.
+
+That is the synthesis. Experience is a stock, built by a flow: junior work, errors, code review, a senior saying "you forgot the security step." Agents raise output today by drawing on that stock — a prompt is a career, compressed — and careers are not being compressed anymore. But if the junior rungs automate first, the flow slows while the stock depreciates, because rules, threats and systems keep changing. By 2030 the reviewer may be an agent too, instructed by seniors who were raised on agents, carrying the same blind checklist as the thing they review. Correlated blind spots are not independent review — and from May 2027, OSFI's E-23 expects independent review anyway.
+
+So here is the budget question for every bank announcing a copilot. Output is counted. Experience is spent. Which one is your firm budgeting for?
+
+#AgenticAI #Banking #FutureOfWork #AIEconomics #SoftwareEngineering
