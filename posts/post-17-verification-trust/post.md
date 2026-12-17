@@ -1,0 +1,17 @@
+Checking is the scarce input.
+
+A copilot can summarize the overnight earnings, clean the data, draft the client note and update the model before the analyst has finished coffee. That is the pattern across the three occupations I have mapped so far. By 2030, about 65% of the junior analyst's day is agent-executable, 70% of the contact-centre shift, and 72% of the junior developer's day. The tasks at the top of those maps share one trait: correctness is cheap to verify. A summary either matches the release or it does not. Clean data either reconciles or it does not.
+
+What remains is different in kind. For the analyst, it is judgment and relationships. In the contact centre, it is de-escalation and the vulnerable client. For the developer, it is system design and clarifying what the business actually asked for. My hypothesis is simple: as generation gets cheaper, the scarce input moves from producing the work to checking it — and the human core is precisely the part where checking is expensive, because the right answer depends on context, consequence and trust.
+
+Now the other side, because it is a strong one. Verification itself can be automated. Agents can check agents. Tests can run on every commit. A second model can grade the first model's output, flag the exception, and route only the hard cases to a person. If checking scales the way generation scales, then scarcity is temporary, the human core shrinks again, and my hypothesis is just a snapshot of a transition. That is the honest antithesis, and parts of it are already true wherever the test is well specified.
+
+But notice what automated checking still needs: someone accountable for the test. Who decided what counts as correct? Who owns the exception the grader waved through? Who answers when the model, the checker and the vendor all point at each other? In Canadian banking, that question now has a supervisor and a date. OSFI's final Guideline E-23 on model risk management, published in September 2025, takes effect for all federally regulated financial institutions on 1 May 2027. OSFI kept the definition of a model intentionally broad, added context for AI and machine-learning model risk, and expects independent review commensurate with the model's risk rating. Checking, in other words, is becoming a supervised obligation — proportional to risk, but not optional.
+
+That is the synthesis. Verification does not disappear when agents arrive; it moves up a level and gets priced. Monday's post made the same point in money form: the large AI-value figures for banking are stated gross, with no security cost netted out. Generation is counted. Checking is not — yet. E-23 is what "yet" looks like with a calendar attached, about four and a half months from now.
+
+There is a pipeline problem hiding inside that deadline. The people who learn to check models are trained by doing the junior work first: summarizing, reconciling, testing, catching the error before it travels. If those rungs automate first, banks may reach May 2027 needing more accountable checkers while training fewer of them. The scarce input would not be the model. It would be the person qualified to say the model is wrong.
+
+So when a bank announces its next copilot, should we ask how much work it generates — or who is accountable for checking it, and where that person was trained?
+
+#AgenticAI #Banking #ModelRisk #AIEconomics #FutureOfWork

@@ -33,6 +33,7 @@ and is not in this repo.
 | Synthesis | Eight Occupations, One Pattern | The AEI public launch — eight junior occupations, 55%–72% agent-executable; not one of the fourteen; follows the daily run |
 | 15 | What the Big Five Missed #3: The Security Bill | Four firms state AI value gross, none nets out security cost; Information Security Analysts observed exposure 0.49 |
 | 16 | The Junior Analyst, Read Against the Indicators | Task map says ~65% agent-executable; US analyst headcount +24% and median pay +12.2% (2021–2025) — deployment is not displacement yet |
+| 17 | Verification & Trust | 65% / 70% / 72% agent-executable; the human core is where checking is expensive — OSFI E-23 makes checking a supervised obligation from 1 May 2027 |
 
 Scope: banking, starting with Canada's Big 5 and expanding to North
 America's top 10. Posts 11 and 12 apply the same task-level method
