@@ -1,6 +1,6 @@
 """Scoreboard #7 chart — Canada vs US AI adoption by sector.
 Canada: StatCan Q2 2026 (12 months, produce goods/deliver services).
-US: Census BTOS Nov 16-29 2026 (2 weeks, any function).
+US: Census BTOS cycle 202625, Nov 30-Dec 13 2026 (2 weeks, any function).
 Definitions differ; chart labels say so.
 Run from the repo root: python3 code/make_chart_scoreboard7.py
 """
@@ -12,7 +12,7 @@ import numpy as np
 sectors = ["All businesses", "Information", "Finance &\ninsurance",
            "Professional\nservices"]
 canada = [19.2, 42.3, 40.4, 32.4]
-us = [24.6, 45.9, 37.5, 41.4]
+us = [24.7, 48.7, 36.5, 43.2]
 
 x = np.arange(len(sectors))
 fig, ax = plt.subplots(figsize=(10, 5.2))
