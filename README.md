@@ -35,7 +35,7 @@ and is not in this repo.
 | 16 | The Junior Analyst, Read Against the Indicators | Task map says ~65% agent-executable; US analyst headcount +24% and median pay +12.2% (2021–2025) — deployment is not displacement yet |
 | 17 | Verification & Trust | 65% / 70% / 72% agent-executable; the human core is where checking is expensive — OSFI E-23 makes checking a supervised obligation from 1 May 2027 |
 | 18 | Experience Is the Prompt | Juniors gain most output (+21–40%) and keep less skill (50% vs 67% quiz) — experience is a stock, junior work is the flow |
-| Scoreboard #7 | Canada vs US: Two-Speed Adoption | Headline gap 19.2% vs 24.6% partly measurement; finance at parity (40.4% vs 37.5%), professional services the real gap |
+| Scoreboard #7 | Canada vs US: Two-Speed Adoption | Headline gap 19.2% vs 24.7% partly measurement; finance at parity (40.4% vs 36.5%), professional services the real gap (32.4% vs 43.2%) |
 
 Scope: banking, starting with Canada's Big 5 and expanding to North
 America's top 10. Posts 11 and 12 apply the same task-level method
@@ -104,3 +104,4 @@ Code: MIT. Own scores and text: CC-BY-4.0. Anthropic Economic Index
 data: CC-BY (code MIT) — licence gate resolved 2026-11-25 on a live
 check. Data compiled from other public sources — see `SOURCES.md`
 for provenance and original licences.
+| Dec 23 | [The Copilot That Cannot Learn](posts/copilot-cannot-learn/) | Enterprise copilots cannot train on your data; the bank must build its own learning layer |
