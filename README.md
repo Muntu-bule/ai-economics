@@ -1,5 +1,7 @@
 # Big 5 AI Economics — Open Research
 
+By **Maurice Mpiana** ([LinkedIn](https://www.linkedin.com/in/maurice-mpiana-6a724919)) — independent consultant, MMIT; formerly RBC Technology & Operations (to October 2026). Release: [v0.1](https://github.com/Muntu-bule/ai-economics/releases/tag/v0.1).
+
 Independent, data-first research on what generative and agentic AI is
 doing to jobs, tasks, and wages in Canadian banking — built so
 **anyone can verify every number**.
@@ -59,7 +61,7 @@ a blind validation pass; their method notes and chart footers say so.
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
-python3 code/make_chart.py        # Post 01 — and make_chart2.py … make_chart15.py, make_chart_synthesis.py for the rest
+python3 code/make_chart.py        # Post 01 — and make_chart2.py … make_chart18.py, make_chart_synthesis.py, make_chart_scoreboard7.py, make_chart_copilot.py for the rest
 ```
 
 ## Reproduce the wage diff-in-diff
