@@ -87,3 +87,8 @@ Accessed Nov 2026. The firms do not publish the same kind of number — McKinsey
 - GitHub Docs, model hosting: GitHub does not use Copilot Business or Copilot Enterprise customer data to train AI models; individual Free/Pro/Pro+/Max interaction data may be used to train and improve models, subject to settings and opt-out. https://docs.github.com/en/copilot/reference/ai-models/model-hosting
 - GitHub Octoverse 2026: agent-started pull requests 17% in March to more than 40% in September 2026; agent-involved PRs merged within two weeks 83% in February to 90% in September, vs about 86% without detected agent involvement. Detected agents only, platform-wide not banks, merge speed not quality; GitHub sells the tools.
 - McKinsey, "Unlocking value from technology in banking": at large banks that disclose, "run the bank" and "mandatory change" often up to 70% of technology budgets. Both qualifiers retained.
+
+## The 2027 Agenda (Dec 30 finale, checked 2026-12-21)
+- Macklem, "Financial stability in the age of AI," Bank of Canada remarks, 15 Dec 2026: AI could add 0.1 to more than 1 percentage point to annual growth vs ~1.5% trend; no broad-based job losses yet, less hiring in AI-exposed jobs, gains at leading firms not yet economy-wide. https://www.bankofcanada.ca/wp-content/uploads/2026/12/remarks-121526.pdf
+- Bank of Canada Staff Working Paper 2026-27, "Monetary Policy in an AI-Driven Two-Speed Economy": augmentation and automation both lower labor demand short-run; aggregate inflation an unreliable signal. Staff research, not Bank policy. https://www.bankofcanada.ca/wp-content/uploads/2026/07/swp2026-27.pdf
+- Finance adoption Canada 40.4% / US 36.5%: Scoreboard #7 figures (StatCan Q2 2026; Census BTOS cycle 202625).

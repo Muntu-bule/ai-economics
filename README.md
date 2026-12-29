@@ -107,3 +107,4 @@ data: CC-BY (code MIT) — licence gate resolved 2026-11-25 on a live
 check. Data compiled from other public sources — see `SOURCES.md`
 for provenance and original licences.
 | Dec 23 | [The Copilot That Cannot Learn](posts/copilot-cannot-learn/) | Enterprise copilots cannot train on your data; the bank must build its own learning layer |
+| Dec 30 | [The 2027 Agenda](posts/finale-2027-agenda/) | Year-end finale: who captures the AI surplus — wages, margins, or prices? |
